@@ -9,7 +9,7 @@ import Favouritecontext from './Favouritecontext'
 
 const Moviedetial = () => {
   const navigate = useNavigate();
-  const { id } = useParams()
+  const { id } = useParams()  
   const location = useLocation()
   const mediatype = location.pathname.startsWith('/tv/') ? 'tv' : 'movie'
   const [notfound, setnotfound] = useState(false)

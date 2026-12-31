@@ -9,6 +9,7 @@ export function Favouriteprovider({ children }) {
     );
 
     const togglefavourite = (item) => {
+        
         setfavouritedata((prev) => {
             const exists = prev.some((x) => x.id === item.id)
             if (exists) return prev.filter((x) => x.id !== item.id)
