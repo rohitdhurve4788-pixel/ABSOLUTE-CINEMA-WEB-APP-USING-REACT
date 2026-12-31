@@ -60,7 +60,7 @@ My next learning goals are Node.js, Express.js, MongoDB, and building backend pr
 
 ## ❤️ Feedback
 
-If you like this project, consider giving the repository a ⭐ Star.
+If you like my efforts, consider giving the repository a ⭐ Star.
 
 Suggestions and improvements are always welcome!
 
